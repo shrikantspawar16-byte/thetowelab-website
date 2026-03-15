@@ -1,0 +1,20 @@
+# Enable URL Rewriting
+RewriteEngine On
+
+# Remove .html extension from URLs
+# If the requested file doesn't exist (no extension)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# Try adding .html to the request
+RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+# Redirect .html URLs to extension-less URLs
+RewriteCond %{THE_REQUEST} ^GET\ /[^?\s]+\.html
+RewriteRule ^(.+)\.html$ /$1 [R=301,L,NE]
+
+# Set default directory index
+DirectoryIndex index.html
+
+# Optional: Force HTTPS (uncomment if you have SSL)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

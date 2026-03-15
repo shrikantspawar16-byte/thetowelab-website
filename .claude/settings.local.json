@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(python3:*)",
+      "Bash(sips:*)",
+      "Bash(find:*)",
+      "Bash(/usr/bin/php:*)",
+      "Bash(chmod:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(netlify status:*)",
+      "Bash(npx netlify-cli:*)",
+      "WebFetch(domain:thetowelab.netlify.app)",
+      "Bash(pip3 install:*)",
+      "Bash(/tmp/imgenv/bin/pip install:*)",
+      "Bash(/tmp/imgenv/bin/python3:*)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\")",
+      "Bash(. \"$NVM_DIR/nvm.sh\")"
+    ]
+  }
+}

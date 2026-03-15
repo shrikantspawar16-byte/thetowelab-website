@@ -1,0 +1,23 @@
+{
+  "name": "towe-lab-website",
+  "version": "1.0.0",
+  "description": "Academic research website for The Towe Lab at University Hospitals Cleveland Medical Center",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "deploy": "surge",
+    "deploy:netlify": "netlify deploy --prod"
+  },
+  "keywords": [
+    "academic",
+    "research",
+    "thoracic surgery",
+    "medical",
+    "website"
+  ],
+  "author": "The Towe Lab",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {},
+  "dependencies": {}
+}
